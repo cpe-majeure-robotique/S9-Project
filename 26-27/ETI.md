@@ -129,7 +129,7 @@
 |N| Sujets                                                       | Nb groupes     | Pers. par grp |   Salle  | Contrainte ordi  |
 |-| ------------------------------------------------------------ | -------------- | ------------- | -------- | ---------------- |
 |1| [ArmAgent : un agent LLM aux commandes du bras xArm7](ArmAgent.md)|        2       |  2 à 4        |          |                  |
-|2| [Navigation MPPI Véhicule autonome Crawler](Crawler.md)      |        2       |  2 à 4        |          |                  |
+|2| [Crawler : Cartes générées, HotSwap, UWB](Crawler.md)        |        1       |  2 à 4        |          |                  |
 
 # Aides :
 - [Tuto GIT](https://www.youtube.com/watch?v=gp_k0UVOYMw)
