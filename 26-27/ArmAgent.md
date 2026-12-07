@@ -11,10 +11,10 @@ Faire piloter le bras **xArm7** par un **LLM multimodal open-weights**, sans ré
 ## 📝 Attendus
 
 - **Infrastructure** : contrôle du xArm7 (SDK / ROS 2), caméras calibrées, serveur LLM/VLM local sur la GB10 avec *function calling*
-- **Harness** : un jeu d'outils robot appelables par le LLM, avec des garde-fous qu'il ne peut pas contourner (zone de travail, vitesses)
+- **Harness** : un jeu d'outils robot appelables par le LLM, avec des garde-fous (Gardrails) qu'il ne peut pas contourner (zone de travail, vitesses)
 - **Boucle agent** : observer, raisonner, agir, vérifier, avec gestion des échecs
 - **Auto-amélioration** : le LLM analyse ses échecs et propose des modifications de son harness. Ces modifications sont versionnées et validées par un humain.
-- **Évaluation** : protocole et métriques que vous définirez, sur des cas jamais vus pendant le développement
+- **Évaluation / Benchmark** : protocole et métriques que vous définirez, sur des cas jamais vus pendant le développement
 
 ## ➕ Options (selon la taille du groupe)
 
