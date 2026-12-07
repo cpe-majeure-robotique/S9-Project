@@ -1,4 +1,4 @@
-# 🚗 Navigation MPPI pour Véhicule Autonome de Type Crawler
+# Crawler : localisation RTLS - Design cartes - 
 
 ![Crawler](img/Crawler.png)
 
@@ -12,35 +12,30 @@ Continuer le développement du véhicule autonome de type "Crawler" en intégran
 
 ## 📋 Tâches Attendues
 
-### **1. Côté Jetson / ROS2**
+### **1. Géolocalisation indoor UWB RTLS **
 
-#### Tâches Principales
+- Installation de d'ancres
+- Paramétrage de géolocalisation indoor.
+- Intégration à nav2
 
-- Installer Jetson en Ubuntu 24.04 avec ROS2 Jazzy
-- Faire rouler le Crawler dans Gazebo Harmonic avec Nav2 (peut être fait sur PC école)
-- Prendre en compte la caméra 3D dans Nav2 (peut être fait sur PC école)
-- Utiliser le local planner MPPI dans Nav2 (peut être fait sur PC école)
-- Communiquer en bus CAN avec la carte moteur (peut être fait sur PC école)
-- Écrire le driver ros2_control de la partie motorisation/direction du véhicule (peut être fait sur PC école)
 
-#### Tâches Optionnelles
+### **2. Navigation avec Radar **
+Le module "Pare-choc avant" contient un radar 60Ghz de référence AWR6843 (équivalent à IWR6843, mais avec la tenue en température pour l'automobile). Il s'agit de faire une preuve de concept de l'usage du radar en situation de conduite du véhicule. Par exemple la caractérisation des piétons. Ce radar est relié à un bus FD-CAN et USB. Un premier PoC est à faire en USB (e.g. https://github.com/kimsooyoung/mmwave_ti_ros). Une version CAN sera ensuite à mettre au point.
 
-- Intégrer l'IMU dans Nav2
+Le système devra être intégré à la navigation des Crawler (nav2)
 
----
 
-### **2. Côté Embarqué**
+### **3. Redesign carte avec pipeline agentique **
 
-#### Tâches Principales
+L'idée est de créer plusieurs agents locaux permettant de designer et pré-commander des cartes électronique avec leur boitier. Le PoC se fera sur une carte du Crawler.
 
-- Finaliser le firmware du pare-chocs arrière
-- Écrire le firmware de la carte moteur
+2 méthodes possibles :
+- Soit à partir de design as a code : tscircuit
+- Soit à partir d'un MCP Kicad : KiCAD-MCP-Server (mixelpixx)
 
-#### Tâches Optionnelles
 
-- Intégrer la carte radar
-- Finaliser et intégrer la carte IO pour les lumières
-- Finaliser et intégrer la carte BMS pour la gestion des batteries à chaud
+### **4. Jumeau numérique du Crawler **
+- Jumeau numérique sous Gazebo et/ou Isaac Sim
 
 ---
 
@@ -48,6 +43,8 @@ Continuer le développement du véhicule autonome de type "Crawler" en intégran
 
 ### Matériel
 
+- **MDEK1001** : Kit RTLS basé sur module UWB/Bluetooth DMW1001C
+- **Radar AWR6843** : Radar 60Ghz automobile
 - **Jetson Xavier Orin** : Plateforme de calcul embarquée
 - **STM32** : Microcontrôleurs pour les fonctions embarquées
 - **Bus CAN** : Communication entre les cartes électroniques
