@@ -37,20 +37,22 @@
   - Préparez un premier jeu de slides, une démo fonctionnelle (bien que incomplète), et une vidéo "brute" (sans montage) en cas d'échec de la démo.
 
   
-- 20/01 : Seulement pour l'équipe participant à l'inter-majeures. Envoyer :
-  - Titre du projet
-  - 1 image représentant leur projet
-  - 1 vidéo courte de teasing de leur projet (<3min)
-  - 1 présentation courte de leur projet (max. 5 slids)
 
-- 21/01 :
-  - Fin des commits sur GitLab à 8h30 (**fin des rendus**) et livraison sous forme de **Tag** nommé *v1.0*
-  - Soutenances à 8h30
-  - Bilan Majeure à 11h ????
-  - :tropical_drink: Apéro à 12h avec mise en commun
+- 22/01 :
+
+  - Seulement pour l'équipe participant à l'inter-majeures. Envoyer :
+    - Titre du projet
+    - 1 image représentant leur projet
+    - 1 vidéo courte de teasing de leur projet (<3min)
+    - 1 présentation courte de leur projet (max. 5 slids)
+
+  - Fin des commits sur GitLab à 8h00 (**fin des rendus**) et livraison sous forme de **Tag** nommé *v1.0*
+  - Soutenances à 8h
+  - Bilan Majeure ?
+  - :tropical_drink: Apéro à 12h15 avec mise en commun
 
 
-- 22/01 : Soutenances inter-majeures dans le Grand Amphi 13h30-17h45
+  - Soutenances inter-majeures dans le Grand Amphi 13h30-17h45
 
 
 - 25/01 - 29/01 : Travail complémentaire si exigé par les profs :

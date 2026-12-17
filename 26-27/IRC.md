@@ -4,35 +4,39 @@
 
 ![GitLab Board](https://raw.githubusercontent.com/cpe-majeure-robotique/S9-Project-19-20/master/images/GitLab_Board.png)
 
-- 02/12 PM : Début du Sprint 1
+- 17/12 : Début du Sprint 1
   - Inscriptions à un sujet
   - Appropriation du sujet / Lecture de documents
   - Téléchargement des outils ou récupération du matériel si besoin
 
-- 03/12 PM : 
+- 18/12 :
   - Prise en main de l'environnement de travail
   - Voir si besoin de composants à commander (pas un droit mais une exception à valider)
   - Organisation **obligatoire** de votre [Board Issues Gitlab](https://www.youtube.com/watch?v=CiolDtBIOA0)
   - Premier commit **obligatoire** à pousser sur GitLab
 
-- 15/12 :
-  - Dernier délai pour passer d'éventuelles commandes
+- 08/01 : Fin du premier sprint
+  - Présentation (à votre poste) des features du sprint 1, de 8h à 10h
+  - Rendu intermédiaire sous forme de **[Tag](https://docs.gitlab.com/ee/university/training/topics/tags.html)** nommé *vIntermediate* (avant 12h) 
 
-- 18/12 : Fin du premier sprint
-  - Présentation informelle des features du sprint 1, de 14h30 à 17h
-  - Rendu intermédiaire sous forme de **[Tag](https://docs.gitlab.com/ee/university/training/topics/tags.html)** nommé *vIntermediate* (avant 17h30) 
-
-- 04/01 : Début du second Sprint
-
-- 20/01 : Seulement pour l'équipe participant à l'inter-majeures. Envoyer :
-  - Titre du projet
-  - 1 image représentant leur projet
-  - 1 vidéo courte de teasing de leur projet (<3min)
-  - 1 présentation courte de leur projet (max. 5 slids)
+- 08/01 PM : Début du second Sprint
 
 
-- 21/01 PM : 
+
+- 22/01 PM : 
   - Fin du second sprint
+  
+  - Fin des commits sur GitLab à 8h00 (**fin des rendus**) et livraison sous forme de **Tag** nommé *v1.0*
+  - Soutenances de 8h à 12h
+
+  - Seulement pour l'équipe participant à l'inter-majeures. Envoyer :
+    - Titre du projet
+    - 1 image représentant leur projet
+    - 1 vidéo courte de teasing de leur projet (<3min)
+    - 1 présentation courte de leur projet (max. 5 slids)
+
+  - :tropical_drink: Apéro à 12h15 avec mise en commun
+
   - Soutenance inter-majeures (ETI, IRC) du meilleur projet de chaque majeur en grand amphi à 14h :
       - 1 vidéo courte (<3min)
       - 1 présentation du comment ça marche (max 5 slides)
@@ -43,9 +47,7 @@
           o Le projet le plus technique/complexe   
 
 - 22/01 : 
-  - Fin des commit sur GitLab à 9h (**fin des rendus**) et livraison sous forme de **Tag** nommé *v1.0*
-  - Soutenances de 9h à 12h
-  - :tropical_drink: Apéro à 12h avec mise en commun
+
 
 - + : Travail complémentaire si exigé par les profs :
   - Livraison sous forme de **Tag** nommé *v2.0*
@@ -121,8 +123,8 @@
 
 |N| Sujets                                                       | Nb groupes     | Pers. par grp |   Salle  | Contrainte ordi  |
 |-| ------------------------------------------------------------ | -------------- | ------------- | -------- | ---------------- |
-|1| [Avatar IA](Avatar.md)                                       |        2       |  2 à 4        |          |                  |
-|2| [LIMO](LIMO.md)                                              |        2       |  2 à 4        |          |                  |
+|1| [Baxter / Avatar](Avatar.md)                                          |        1       |  2 à 4        |          |                  |
+|2| [Mission de terrain](LIMO-Drone.md)                                              |        1       |  2 à 4        |          |                  |
 |3| [Agent IA Code Benchmark](Agent_IA_Code_Benchmark.md)        |        2       |  2 à 4        |          |                  |
 |4| [Billard](Billard.md)                                        |        1       |  2 à 4        |          |                  |
 
