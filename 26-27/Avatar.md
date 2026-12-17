@@ -1,6 +1,6 @@
 # Sujet 1 - Baxtar (Le Baxter / Avatar)
 
-![avatar](img/avatar.webp)
+![avatar baxter](img/baxter_avatar.png)
 
 
 ## Objectifs
@@ -25,7 +25,7 @@
 
 
 
-![avatar baxter](img/baxter_avatar.png)
+
 
 
 

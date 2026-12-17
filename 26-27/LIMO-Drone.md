@@ -1,10 +1,7 @@
 # Sujet 2 - Scénario libre avec le LIMO (+ drone si besoin)
 
-  <video class="videoembed" autoplay muted loop playsinline>
-    <source src="img/Limo.mp4" type="video/mp4">
+![alt text](img/image.png)
 
-    Your browser does not support the video tag.
-  </video>
 
 ## Objectifs
 - Usage de 1 robot LIMO (+ drone) pour un scénario robotique à définir. 
