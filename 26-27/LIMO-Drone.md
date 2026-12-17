@@ -1,6 +1,6 @@
 # Sujet 2 - Scénario libre avec le LIMO (+ drone si besoin)
 
-![alt text](img/image.png)
+![alt text](img/limo_gif.gif)
 
 
 ## Objectifs
