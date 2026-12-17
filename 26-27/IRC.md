@@ -123,10 +123,10 @@
 
 |N| Sujets                                                       | Nb groupes     | Pers. par grp |   Salle  | Contrainte ordi  |
 |-| ------------------------------------------------------------ | -------------- | ------------- | -------- | ---------------- |
-|1| [Baxter / Avatar](Avatar.md)                                          |        1       |  2 à 4        |          |                  |
-|2| [Mission de terrain](LIMO-Drone.md)                                              |        1       |  2 à 4        |          |                  |
-|3| [Agent IA Code Benchmark](Agent_IA_Code_Benchmark.md)        |        2       |  2 à 4        |          |                  |
-|4| [Billard](Billard.md)                                        |        1       |  2 à 4        |          |                  |
+|1| [Baxter / Avatar](Avatar.md)                                     |      1     |  2 à 4        |          |                  |
+|2| [Mission de terrain](LIMO-Drone.md)                              |      1     |  2 à 4        |          |                  |
+|3| [Harnais agentique salle robotique](Agent_IA_Code_Benchmark.md)  |      2     |  2 à 4        |          |                  |
+|4| [Billard augmenté](Billard.md)                                   |      1     |  2 à 4        |          |                  |
 
 # Aides :
 - [Tuto GIT](https://www.youtube.com/watch?v=gp_k0UVOYMw)
